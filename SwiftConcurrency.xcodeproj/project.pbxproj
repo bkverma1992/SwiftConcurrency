@@ -11,14 +11,20 @@
 		18BA5E5030C81E5700D72280 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18BA5E4F30C81E5700D72280 /* ContentView.swift */; };
 		18BA5E5230C81E5B00D72280 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 18BA5E5130C81E5B00D72280 /* Assets.xcassets */; };
 		18BA5E5530C81E5B00D72280 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 18BA5E5430C81E5B00D72280 /* Preview Assets.xcassets */; };
+		18BA5E5C30C820FA00D72280 /* UserViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18BA5E5B30C820FA00D72280 /* UserViewModel.swift */; };
+		86F1CE73F7B78272E14B49DA /* Pods_SwiftConcurrency.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 41AECFE4FEB547B43A000DBE /* Pods_SwiftConcurrency.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		014CFFB9D39F3D42197FAE34 /* Pods-SwiftConcurrency.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SwiftConcurrency.release.xcconfig"; path = "Target Support Files/Pods-SwiftConcurrency/Pods-SwiftConcurrency.release.xcconfig"; sourceTree = "<group>"; };
+		0B77CCE0EA6AF0AF2EC4B56D /* Pods-SwiftConcurrency.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SwiftConcurrency.debug.xcconfig"; path = "Target Support Files/Pods-SwiftConcurrency/Pods-SwiftConcurrency.debug.xcconfig"; sourceTree = "<group>"; };
 		18BA5E4A30C81E5700D72280 /* SwiftConcurrency.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SwiftConcurrency.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		18BA5E4D30C81E5700D72280 /* SwiftConcurrencyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftConcurrencyApp.swift; sourceTree = "<group>"; };
 		18BA5E4F30C81E5700D72280 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		18BA5E5130C81E5B00D72280 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		18BA5E5430C81E5B00D72280 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		18BA5E5B30C820FA00D72280 /* UserViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserViewModel.swift; sourceTree = "<group>"; };
+		41AECFE4FEB547B43A000DBE /* Pods_SwiftConcurrency.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_SwiftConcurrency.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -26,6 +32,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				86F1CE73F7B78272E14B49DA /* Pods_SwiftConcurrency.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -37,6 +44,8 @@
 			children = (
 				18BA5E4C30C81E5700D72280 /* SwiftConcurrency */,
 				18BA5E4B30C81E5700D72280 /* Products */,
+				2F26CB65107C1B2E03AFCEF5 /* Pods */,
+				51A9308272511B1B1BB2E19C /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -53,6 +62,7 @@
 			children = (
 				18BA5E4D30C81E5700D72280 /* SwiftConcurrencyApp.swift */,
 				18BA5E4F30C81E5700D72280 /* ContentView.swift */,
+				18BA5E5B30C820FA00D72280 /* UserViewModel.swift */,
 				18BA5E5130C81E5B00D72280 /* Assets.xcassets */,
 				18BA5E5330C81E5B00D72280 /* Preview Content */,
 			);
@@ -67,6 +77,23 @@
 			path = "Preview Content";
 			sourceTree = "<group>";
 		};
+		2F26CB65107C1B2E03AFCEF5 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				0B77CCE0EA6AF0AF2EC4B56D /* Pods-SwiftConcurrency.debug.xcconfig */,
+				014CFFB9D39F3D42197FAE34 /* Pods-SwiftConcurrency.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		51A9308272511B1B1BB2E19C /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				41AECFE4FEB547B43A000DBE /* Pods_SwiftConcurrency.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -74,6 +101,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 18BA5E5830C81E5B00D72280 /* Build configuration list for PBXNativeTarget "SwiftConcurrency" */;
 			buildPhases = (
+				A20F3BCC158BA505B19D39B7 /* [CP] Check Pods Manifest.lock */,
 				18BA5E4630C81E5700D72280 /* Sources */,
 				18BA5E4730C81E5700D72280 /* Frameworks */,
 				18BA5E4830C81E5700D72280 /* Resources */,
@@ -132,12 +160,38 @@
 		};
 /* End PBXResourcesBuildPhase section */
 
+/* Begin PBXShellScriptBuildPhase section */
+		A20F3BCC158BA505B19D39B7 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-SwiftConcurrency-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
 /* Begin PBXSourcesBuildPhase section */
 		18BA5E4630C81E5700D72280 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 				18BA5E5030C81E5700D72280 /* ContentView.swift in Sources */,
+				18BA5E5C30C820FA00D72280 /* UserViewModel.swift in Sources */,
 				18BA5E4E30C81E5700D72280 /* SwiftConcurrencyApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -261,6 +315,7 @@
 		};
 		18BA5E5930C81E5B00D72280 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0B77CCE0EA6AF0AF2EC4B56D /* Pods-SwiftConcurrency.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -289,6 +344,7 @@
 		};
 		18BA5E5A30C81E5B00D72280 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 014CFFB9D39F3D42197FAE34 /* Pods-SwiftConcurrency.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;

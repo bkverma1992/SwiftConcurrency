@@ -8,13 +8,19 @@
 import SwiftUI
 
 struct ContentView: View {
+    @StateObject private var vm = UserViewModel()
+
+    
     var body: some View {
         VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundColor(.accentColor)
-            Text("Hello, world!")
+            Text(vm.userName)
         }
+        .task {
+            vm.getUser()
+            print(vm.userName)
+            print(await vm.getUserUsingAsynclet())
+        }
+        
         .padding()
     }
 }
