@@ -47,6 +47,56 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		188F9FCE30CABC2F00E67982 /* User */ = {
+			isa = PBXGroup;
+			children = (
+				188F9FCF30CABC4600E67982 /* Modal */,
+				188F9FD230CABC8000E67982 /* Service */,
+				188F9FD130CABC6000E67982 /* ViewModal */,
+				188F9FD030CABC5800E67982 /* View */,
+			);
+			path = User;
+			sourceTree = "<group>";
+		};
+		188F9FCF30CABC4600E67982 /* Modal */ = {
+			isa = PBXGroup;
+			children = (
+				181A0EFD30C9CCEB002EF6C5 /* UserListModel.swift */,
+			);
+			path = Modal;
+			sourceTree = "<group>";
+		};
+		188F9FD030CABC5800E67982 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				181A0EF930C9CCB7002EF6C5 /* UsserListView.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		188F9FD130CABC6000E67982 /* ViewModal */ = {
+			isa = PBXGroup;
+			children = (
+				181A0EFB30C9CCCF002EF6C5 /* UserListViewModel.swift */,
+			);
+			path = ViewModal;
+			sourceTree = "<group>";
+		};
+		188F9FD230CABC8000E67982 /* Service */ = {
+			isa = PBXGroup;
+			children = (
+				188F9FCC30CA846400E67982 /* UserServiceLayer.swift */,
+			);
+			path = Service;
+			sourceTree = "<group>";
+		};
+		188F9FD330CABD1900E67982 /* Product */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Product;
+			sourceTree = "<group>";
+		};
 		18BA5E4130C81E5700D72280 = {
 			isa = PBXGroup;
 			children = (
@@ -71,10 +121,8 @@
 				18BA5E4D30C81E5700D72280 /* SwiftConcurrencyApp.swift */,
 				18BA5E4F30C81E5700D72280 /* ContentView.swift */,
 				18BA5E5B30C820FA00D72280 /* UserViewModel.swift */,
-				181A0EF930C9CCB7002EF6C5 /* UsserListView.swift */,
-				181A0EFB30C9CCCF002EF6C5 /* UserListViewModel.swift */,
-				181A0EFD30C9CCEB002EF6C5 /* UserListModel.swift */,
-				188F9FCC30CA846400E67982 /* UserServiceLayer.swift */,
+				188F9FCE30CABC2F00E67982 /* User */,
+				188F9FD330CABD1900E67982 /* Product */,
 				18BA5E5130C81E5B00D72280 /* Assets.xcassets */,
 				18BA5E5330C81E5B00D72280 /* Preview Content */,
 			);

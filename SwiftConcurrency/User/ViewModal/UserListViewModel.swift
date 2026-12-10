@@ -17,20 +17,18 @@ class UserListViewModel: ObservableObject {
     private let limit = 30
     private var isLoader = false
     private var hasMoreData = true
-
-   
+    
     func userData() async {
         guard !isLoader && hasMoreData else {return}
         isLoader = true
         defer {
             isLoader = false
         }
-        
         do {
             guard let response = try await service.featchUerData(limit, skip) else {
-                            hasMoreData = false
-                            return
-                        }
+                hasMoreData = false
+                return
+            }
             users.append(contentsOf: response.users)
             skip += response.users.count
             hasMoreData = response.users.count < response.total
@@ -38,5 +36,4 @@ class UserListViewModel: ObservableObject {
             print(error.localizedDescription)
         }
     }
-
 }

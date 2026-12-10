@@ -25,7 +25,6 @@ struct UsserListView: View {
             }
         }
         .padding(.leading, 16)
-        
         .task {
             if vm.users.isEmpty {
                 await vm.userData()
