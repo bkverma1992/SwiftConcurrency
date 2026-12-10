@@ -7,6 +7,10 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		181A0EFA30C9CCB7002EF6C5 /* UsserListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 181A0EF930C9CCB7002EF6C5 /* UsserListView.swift */; };
+		181A0EFC30C9CCCF002EF6C5 /* UserListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 181A0EFB30C9CCCF002EF6C5 /* UserListViewModel.swift */; };
+		181A0EFE30C9CCEB002EF6C5 /* UserListModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 181A0EFD30C9CCEB002EF6C5 /* UserListModel.swift */; };
+		188F9FCD30CA846400E67982 /* UserServiceLayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 188F9FCC30CA846400E67982 /* UserServiceLayer.swift */; };
 		18BA5E4E30C81E5700D72280 /* SwiftConcurrencyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18BA5E4D30C81E5700D72280 /* SwiftConcurrencyApp.swift */; };
 		18BA5E5030C81E5700D72280 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18BA5E4F30C81E5700D72280 /* ContentView.swift */; };
 		18BA5E5230C81E5B00D72280 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 18BA5E5130C81E5B00D72280 /* Assets.xcassets */; };
@@ -18,6 +22,10 @@
 /* Begin PBXFileReference section */
 		014CFFB9D39F3D42197FAE34 /* Pods-SwiftConcurrency.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SwiftConcurrency.release.xcconfig"; path = "Target Support Files/Pods-SwiftConcurrency/Pods-SwiftConcurrency.release.xcconfig"; sourceTree = "<group>"; };
 		0B77CCE0EA6AF0AF2EC4B56D /* Pods-SwiftConcurrency.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SwiftConcurrency.debug.xcconfig"; path = "Target Support Files/Pods-SwiftConcurrency/Pods-SwiftConcurrency.debug.xcconfig"; sourceTree = "<group>"; };
+		181A0EF930C9CCB7002EF6C5 /* UsserListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsserListView.swift; sourceTree = "<group>"; };
+		181A0EFB30C9CCCF002EF6C5 /* UserListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserListViewModel.swift; sourceTree = "<group>"; };
+		181A0EFD30C9CCEB002EF6C5 /* UserListModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserListModel.swift; sourceTree = "<group>"; };
+		188F9FCC30CA846400E67982 /* UserServiceLayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserServiceLayer.swift; sourceTree = "<group>"; };
 		18BA5E4A30C81E5700D72280 /* SwiftConcurrency.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SwiftConcurrency.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		18BA5E4D30C81E5700D72280 /* SwiftConcurrencyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftConcurrencyApp.swift; sourceTree = "<group>"; };
 		18BA5E4F30C81E5700D72280 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
@@ -63,6 +71,10 @@
 				18BA5E4D30C81E5700D72280 /* SwiftConcurrencyApp.swift */,
 				18BA5E4F30C81E5700D72280 /* ContentView.swift */,
 				18BA5E5B30C820FA00D72280 /* UserViewModel.swift */,
+				181A0EF930C9CCB7002EF6C5 /* UsserListView.swift */,
+				181A0EFB30C9CCCF002EF6C5 /* UserListViewModel.swift */,
+				181A0EFD30C9CCEB002EF6C5 /* UserListModel.swift */,
+				188F9FCC30CA846400E67982 /* UserServiceLayer.swift */,
 				18BA5E5130C81E5B00D72280 /* Assets.xcassets */,
 				18BA5E5330C81E5B00D72280 /* Preview Content */,
 			);
@@ -190,9 +202,13 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				181A0EFE30C9CCEB002EF6C5 /* UserListModel.swift in Sources */,
 				18BA5E5030C81E5700D72280 /* ContentView.swift in Sources */,
 				18BA5E5C30C820FA00D72280 /* UserViewModel.swift in Sources */,
 				18BA5E4E30C81E5700D72280 /* SwiftConcurrencyApp.swift in Sources */,
+				188F9FCD30CA846400E67982 /* UserServiceLayer.swift in Sources */,
+				181A0EFA30C9CCB7002EF6C5 /* UsserListView.swift in Sources */,
+				181A0EFC30C9CCCF002EF6C5 /* UserListViewModel.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

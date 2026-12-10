@@ -9,19 +9,31 @@ import SwiftUI
 
 struct ContentView: View {
     @StateObject private var vm = UserViewModel()
-
+    @State private var navigatation = false
+    
     
     var body: some View {
-        VStack {
-            Text(vm.userName)
-        }
-        .task {
-            vm.getUser()
-            print(vm.userName)
-            print(await vm.getUserUsingAsynclet())
+        NavigationStack {
+            VStack {
+                Text(vm.userName)
+                Button("Next Screen") {
+                    print("Click Action")
+                    navigatation = true
+                }
+            }
+            .task {
+                vm.getUser()
+                print(vm.userName)
+                print(await vm.getUserUsingAsynclet())
+            }
+            
+            .padding()
+            .navigationDestination(isPresented: $navigatation) {
+                UsserListView()
+            }
         }
         
-        .padding()
+        
     }
 }
 

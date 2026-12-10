@@ -64,4 +64,72 @@ class UserViewModel: ObservableObject {
             print(error.localizedDescription)
         }
     }
+    
+    // Find mistakes
+    func fetchUserM() async -> String {
+        
+        return "Bhoopendra"
+    }
+    
+    func getUserM() {
+        Task.detached { [self] in
+            let name = await fetchUserM()
+            await MainActor.run {
+                self.userName = name
+                print(self.userName)
+            }
+        }
+    }
+    
+    func cancelTaskM() {
+        
+        Task.isCancelled
+    }
+    /*
+     Next advanced question – Scenario
+     Maan lijiye aapke paas 3 APIs hain:
+     1. fetchProfile() – Profile data
+     2. fetchPosts() – Posts data
+     3. fetchComments() – Comments data
+     Lekin ab requirement hai ki API 2 ka result API 1 ke result par depend karta hai, aur API 3 independent hai.
+     */
+    
+    func fetchComments() async throws -> [String] {
+        return ["This is first comment", "Hello", "Hi User", "Yes Please"]
+    }
+    
+    func fetchPosts(profile: String) async throws -> [String] {
+        return ["Post 1", "Post 2"]
+    }
+    func profile() async throws -> String {
+        return "Bhoopendra"
+    }
+    
+    func fetch3Api() {
+        Task {
+            do {
+                async let profile = profile()
+                async let comments = fetchComments()
+                
+                // Wait for profile
+                let profileData = try await profile
+                
+                // Posts depend on profile
+                let postData = try await fetchPosts(
+                    profile: profileData
+                )
+                
+                // Wait for comments
+                let commentsData = try await comments
+                
+                print("Profile:", profileData)
+                print("Posts:", postData)
+                print("Comments:", commentsData)
+                
+            } catch {
+                print("Error:", error.localizedDescription)
+            }
+        }
+    }
+    
 }
